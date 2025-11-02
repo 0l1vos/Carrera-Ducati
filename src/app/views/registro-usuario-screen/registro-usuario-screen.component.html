@@ -1,0 +1,129 @@
+
+<section class="login-screen">
+  <div class="login-container">
+    <div class="login-form-section">
+
+      <div class="login-brand">
+        <img src="../../../assets/images/logo-marcas.jpg" alt="Ducati Logo"
+          class="login-logo">
+      </div>
+      <div class="login-logo-images">
+        <img src="../../../assets/images/login-img.jpg" alt="Ducati Logo"
+          class="login-logo-image">
+      </div>
+
+      <h2 class="login-title">Regístrate</h2>
+
+      <form class="login-form" (ngSubmit)="register()">
+
+        <div class="form-group">
+          <input
+            type="text"
+            name="nombre"
+            class="form-control"
+            id="nombre"
+            placeholder="Nombre"
+            autocomplete="given-name" />
+        </div>
+
+        <div class="form-group">
+          <input
+            type="text"
+            name="apellidos"
+            class="form-control"
+            id="apellidos"
+            placeholder="Apellidos"
+            autocomplete="family-name" />
+        </div>
+
+        <div class="form-group">
+          <input
+            type="email"
+            name="email"
+            class="form-control"
+            id="email"
+            placeholder="Correo electrónico"
+            autocomplete="email" />
+        </div>
+
+        <div class="form-group">
+          <div class="password-wrapper">
+            <input
+              [type]="showPassword ? 'text' : 'password'"
+              name="password"
+              class="form-control"
+              id="password"
+              placeholder="Contraseña"
+              autocomplete="new-password" />
+            <button type="button" class="toggle-password"
+              (click)="togglePasswordVisibility()">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none"
+                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+                class="eye-icon">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z" />
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <input
+            type="tel"
+            name="telefono"
+            class="form-control"
+            id="telefono"
+            placeholder="Teléfono"
+            autocomplete="tel" />
+        </div>
+
+        <div class="form-group">
+          <input
+            type="text"
+            name="ciudad"
+            class="form-control"
+            id="ciudad"
+            placeholder="Ciudad"
+            autocomplete="address-level2" />
+        </div>
+
+        <div class="form-group">
+          <select name="edad" id="edad" class="form-control">
+            <option value disabled selected>Edad</option>
+            <option value="18-25">18-25</option>
+            <option value="26-35">26-35</option>
+            <option value="36-45">36-45</option>
+            <option value="46+">46+</option>
+          </select>
+        </div>
+
+        <div class="form-check">
+          <input type="checkbox" id="terminos" name="terminos"
+            class="form-check-input">
+          <label for="terminos" class="form-check-label">
+            <a (click)="abrirTerminos($event)" href="#">Acepto los Términos y
+              Condiciones</a>
+          </label>
+        </div>
+
+        <button class="btn-login btn-register" type="submit" [disabled]="load">
+          Registrarme
+        </button>
+
+        <div class="form-footer-link">
+          ¿Ya tienes una cuenta?
+          <a (click)="router.navigate(['/login-screen'])">Inicia sesión</a>
+        </div>
+
+        <div class="logo-footer">
+          <img src="../../../assets/images/liston-img.jpg" alt="Logo liston"
+            class="logo-footer">
+        </div>
+
+      </form>
+
+    </div>
+  </div>
+</section>

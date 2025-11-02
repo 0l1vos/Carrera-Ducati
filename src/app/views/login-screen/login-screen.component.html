@@ -1,0 +1,66 @@
+<section class="login-screen">
+  <div class="login-container">
+    <div class="login-form-section">
+      <div class="login-brand">
+        <img src="../../../assets/images/logo-marcas.jpg" alt="Ducati Logo"
+          class="login-logo">
+      </div>
+      <div class="login-logo-images">
+        <img src="../../../assets/images/login-img.jpg" alt="Ducati Logo"
+          class="login-logo-image">
+      </div>
+
+      <h2 class="login-title">Iniciar Sesion</h2>
+      <form class="login-form">
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <input
+            type="email"
+            name="username"
+            class="form-control"
+            id="email"
+            placeholder="nombre@correo.com"
+            autocomplete="username" />
+        </div>
+        <div class="form-group">
+          <label for="password">Contraseña</label>
+          <div style="position:relative;">
+            <input
+              id="password"
+              name="password_user"
+              class="form-control pwd"
+              placeholder="Mínimo 8 caracteres"
+              autocomplete="current-password"
+              (keyup.enter)="login()"
+              style="padding-right:40px;" />
+          </div>
+
+        </div>
+        <div class="form-links">
+        </div>
+        <div class="form-links">
+          <a (click)="router.navigate(['/olvide-contrasena'])">Recuperar
+            contraseña</a>
+        </div>
+
+        <button class="btn-login" type="submit" [disabled]="load">
+          Ingresar
+        </button>
+
+        <div class="form-links">
+          <a (click)="router.navigate(['/registro-usuarios-screen'])">Aun no
+            tienes
+            cuenta?
+            Registrate</a>
+        </div>
+
+        <div class="logo-footer">
+          <img src="../../../assets/images/liston-img.jpg" alt="Logo liston"
+            class="logo-footer">
+        </div>
+
+      </form>
+
+    </div>
+  </div>
+</section>
